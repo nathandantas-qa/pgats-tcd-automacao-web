@@ -1,5 +1,7 @@
 # 🤖 TCD - Automação Web com Cypress (Automation Exercise)
 
+[![Cypress E2E Tests - TCD](https://github.com/nathandantas-qa/pgats-tcd-automacao-web/actions/workflows/cypress.yml/badge.svg)](https://github.com/nathandantas-qa/pgats-tcd-automacao-web/actions/workflows/cypress.yml)
+
 ## 🎓 Trabalho de Conclusão de Disciplina (PGATS)
 
 Este projeto implementa a automação de testes End-to-End (E2E) para os casos de teste selecionados da aplicação fictícia **[Automation Exercise](https://automationexercise.com/)**.

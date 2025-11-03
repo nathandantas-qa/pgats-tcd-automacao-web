@@ -1,0 +1,76 @@
+{
+    "searched": "Top",
+    "quantity": 14,
+    "products": [
+        {
+            "name": "Blue Top",
+            "price": "Rs. 500",
+            "linkId": "1"
+        },
+        {
+            "name": "Winter Top",
+            "price": "Rs. 600",
+            "linkId": "5"
+        },
+        {
+            "name": "Summer White Top",
+            "price": "Rs. 400",
+            "linkId": "6"
+        },
+        {
+            "name": "Madame Top For Women",
+            "price": "Rs. 1000",
+            "linkId": "7"
+        },
+        {
+            "name": "Fancy Green Top",
+            "price": "Rs. 700",
+            "linkId": "8"
+        },
+        {
+            "name": "Sleeves Printed Top - White",
+            "price": "Rs. 499",
+            "linkId": "11"
+        },
+        {
+            "name": "Half Sleeves Top Schiffli Detailing - Pink",
+            "price": "Rs. 359",
+            "linkId": "12"
+        },
+        {
+            "name": "Frozen Tops For Kids",
+            "price": "Rs. 278",
+            "linkId": "13"
+        },
+        {
+            "name": "Full Sleeves Top Cherry - Pink",
+            "price": "Rs. 679",
+            "linkId": "14"
+        },
+        {
+            "name": "Printed Off Shoulder Top - White",
+            "price": "Rs. 315",
+            "linkId": "15"
+        },
+        {
+            "name": "Sleeves Top and Short - Blue & Pink",
+            "price": "Rs. 478",
+            "linkId": "16"
+        },
+        {
+            "name": "Little Girls Mr. Panda Shirt",
+            "price": "Rs. 1200",
+            "linkId": "18"
+        },
+        {
+            "name": "Colour Blocked Shirt – Sky Blue",
+            "price": "Rs. 849",
+            "linkId": "24"
+        },
+        {
+            "name": "Lace Top For Women",
+            "price": "Rs. 1400",
+            "linkId": "42"
+        }
+    ]
+}

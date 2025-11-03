@@ -1,0 +1,28 @@
+{
+  "payment": {
+    "name": "John Doe",
+    "cardNumber": "4111111111111111",
+    "cvc": "123",
+    "expiryMonth": "12",
+    "expiryYear": "2025"
+  },
+  "user": {
+    "username": "testuser2",
+    "email": "testuser56415as42@example.com",
+    "title": "Mr",
+    "password": "Password123",
+    "dateOfBirthDay": "2",
+    "dateOfBirthMonth": "2",
+    "dateOfBirthYear": "1992",
+    "firstName": "Test2",
+    "lastName": "User2",
+    "company": "TestCompany2",
+    "address": "123 Test St2, Test City2, Test Country2",
+    "address2": "Apt 4B2",
+    "country": "United States",
+    "state": "Test State2",
+    "city": "Test City2",
+    "zipCode": "12346",
+    "phone": "+1234567891"
+  }
+}
